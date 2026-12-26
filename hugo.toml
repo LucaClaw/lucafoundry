@@ -1,0 +1,5 @@
+baseURL = 'https://lucaclaw.github.io/lucafoundry/'
+locale = 'zh-cn'
+title = 'LucaFoundry'
+hasCJKLanguage = true
+enableRobotsTXT = true
