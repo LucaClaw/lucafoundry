@@ -1,0 +1,19 @@
+/* 中文字体优先使用系统字体，不依赖外部字体 CDN */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+        "Microsoft YaHei", "Noto Sans SC", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+.post-content {
+    line-height: 1.85;
+}
+
+/* 标题编号已由 Obsidian 写入正文，目录不再显示列表圆点，避免与编号并列 */
+.toc ul {
+    list-style: none;
+}
+
+/* 标题编号已由 Obsidian 写入正文，目录不再显示列表圆点，避免与编号并列 */
+.toc ul {
+    list-style: none;
+}

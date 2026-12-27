@@ -9,3 +9,14 @@
 .article-content {
     line-height: 1.85;
 }
+
+/* 标题编号已由 Obsidian 插件写入正文，取消侧栏目录自动叠加的编号，避免双重编号 */
+.toc-nav ol li a:first-of-type::before {
+    counter-increment: none;
+    content: none;
+}
+
+/* 侧栏副标题为空时不占位 */
+.site-description:empty {
+    display: none;
+}

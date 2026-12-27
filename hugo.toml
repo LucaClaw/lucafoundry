@@ -1,59 +1,62 @@
-baseURL = 'https://lucaclaw.github.io/lucafoundry/'
+baseURL = 'https://lucafoundry.github.io/'
 title = 'LucaFoundry'
-theme = 'stack'
+theme = 'papermod'
 locale = 'zh-cn'
-defaultContentLanguage = 'zh'
 hasCJKLanguage = true
 enableRobotsTXT = true
 enableEmoji = true
+defaultContentLanguage = 'zh'
+defaultContentLanguageInSubdir = false
 
 [pagination]
   pagerSize = 10
 
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
 [languages]
   [languages.zh]
-    label = '简体中文'
     locale = 'zh-CN'
-    title = 'LucaFoundry'
+    label = '简体中文'
+    direction = 'ltr'
     weight = 1
-    [languages.zh.params.sidebar]
-      subtitle = '投资 · AI · 创造 · 阅读 · 生活'
+    title = 'LucaFoundry'
+
+[[menu.main]]
+  identifier = 'categories'
+  name = '分类'
+  url = 'categories/'
+  weight = -85
 
 [params]
+  env = 'production'
+  defaultTheme = 'auto'
+  disableThemeToggle = false
   mainSections = ['posts']
-  rssFullContent = true
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowShareButtons = false
+  ShowCodeCopyButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowToc = true
+  TocOpen = false
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
 
-  [params.sidebar]
-    emoji = '🧭'
-    subtitle = '投资 · AI · 创造 · 阅读 · 生活'
-    avatar = ''
+  [params.homeInfoParams]
+    Title = 'LucaFoundry'
+    Content = '个人写作与作品存档。'
 
-  [params.footer]
-    since = 2026
-    customText = ''
-
-  [params.article]
-    headingAnchor = true
-    toc = true
-    readingTime = true
-    [params.article.license]
-      enabled = false
-
-  [params.widgets]
-    homepage = [
-      { type = 'search' },
-      { type = 'categories', params = { limit = 10 } },
-      { type = 'archives', params = { limit = 5 } },
-      { type = 'tag-cloud', params = { limit = 10 } },
-    ]
-    page = [{ type = 'toc' }]
-
-  [params.colorScheme]
-    toggle = true
-    default = 'auto'
-
-  [params.comments]
-    enabled = false
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    minMatchCharLength = 1
+    location = 0
+    threshold = 0.4
+    distance = 100
+    limit = 20
+    keys = ['title', 'permalink', 'summary', 'content']
 
 [markup]
   [markup.goldmark]
@@ -62,4 +65,4 @@ enableEmoji = true
   [markup.tableOfContents]
     startLevel = 2
     endLevel = 4
-    ordered = true
+    ordered = false
