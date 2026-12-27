@@ -1,1 +1,34 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>创造 on LucaFoundry</title><link>https://lucaclaw.github.io/lucafoundry/tags/%E5%88%9B%E9%80%A0/</link><description>Recent content in 创造 on LucaFoundry</description><generator>Hugo -- gohugo.io</generator><language>zh-CN</language><lastBuildDate>Sat, 26 Dec 2026 10:30:00 +0800</lastBuildDate><atom:link href="https://lucaclaw.github.io/lucafoundry/tags/%E5%88%9B%E9%80%A0/index.xml" rel="self" type="application/rss+xml"/><item><title>从一个想法到一个 App：独立开发的思考</title><link>https://lucaclaw.github.io/lucafoundry/posts/from-idea-to-app/</link><pubDate>Sat, 26 Dec 2026 10:30:00 +0800</pubDate><guid>https://lucaclaw.github.io/lucafoundry/posts/from-idea-to-app/</guid><description>&#10; &lt;blockquote&gt;&#10; &lt;p&gt;本文为示例文章，用来展示网站排版效果。&lt;/p&gt;&#10;&#10; &lt;/blockquote&gt;&#10;&lt;h2 id="想法不值钱问题才值钱"&gt;&lt;a href="#%e6%83%b3%e6%b3%95%e4%b8%8d%e5%80%bc%e9%92%b1%e9%97%ae%e9%a2%98%e6%89%8d%e5%80%bc%e9%92%b1" class="header-anchor"&gt;&lt;/a&gt;想法不值钱，问题才值钱&#10;&lt;/h2&gt;&lt;p&gt;很多人都有过这样的时刻：突然想到一个点子，觉得要是做出来肯定有人用。可真正开始动手前，第一个该问的问题不是「这个想法酷不酷」，而是——&lt;strong&gt;它解决的是谁的问题，这个问题足够痛吗？&lt;/strong&gt;&lt;/p&gt;&#10;&lt;p&gt;我自己在做「痛苦清单」这款 App 时，起点并不是一个功能列表，而是一个很具体的感受：人在焦虑或拖延时，脑子里装满了各种零零碎碎的担忧，越是想理清楚，越是乱成一团。于是问题变成了：能不能把这些模糊的痛感，变成一张可以写下、可以看清、可以逐条处理的清单？&lt;/p&gt;&#10;&lt;p&gt;问题定义清楚了，功能做不做、怎么做，反而有了判断标准。&lt;/p&gt;&#10;&lt;h2 id="先做能用的最小版本"&gt;&lt;a href="#%e5%85%88%e5%81%9a%e8%83%bd%e7%94%a8%e7%9a%84%e6%9c%80%e5%b0%8f%e7%89%88%e6%9c%ac" class="header-anchor"&gt;&lt;/a&gt;先做能用的最小版本&#10;&lt;/h2&gt;&lt;p&gt;独立开发者最大的敌人往往不是技术不够，而是&lt;strong&gt;一次想做太多&lt;/strong&gt;。&lt;/p&gt;&#10;&lt;ul&gt;&#10;&lt;li&gt;先列出「必须有」的两三件事，其余全部放进以后再说；&lt;/li&gt;&#10;&lt;li&gt;选一条最短的路径把它做出来，能在自己手机上跑起来就算成功；&lt;/li&gt;&#10;&lt;li&gt;用一周时间自己用，看看哪些设想其实多余，哪些没考虑到的麻烦反复出现。&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;p&gt;最小版本的价值不只是省时间，更是让你尽早&lt;strong&gt;用真实使用反馈修正想象&lt;/strong&gt;。很多在纸上想得无比重要的功能，真正用起来才发现没人会点；而一些不起眼的小细节，反而决定了愿不愿意留下来。&lt;/p&gt;&#10;&lt;h2 id="发布不是终点是迭代的起点"&gt;&lt;a href="#%e5%8f%91%e5%b8%83%e4%b8%8d%e6%98%af%e7%bb%88%e7%82%b9%e6%98%af%e8%bf%ad%e4%bb%a3%e7%9a%84%e8%b5%b7%e7%82%b9" class="header-anchor"&gt;&lt;/a&gt;发布不是终点，是迭代的起点&#10;&lt;/h2&gt;&lt;p&gt;把作品做出来只是一半，把它送到用户手里是另一半。对独立开发者来说，这一半通常更难：&lt;/p&gt;&#10;&lt;ol&gt;&#10;&lt;li&gt;&lt;strong&gt;上架与合规&lt;/strong&gt;：隐私政策、技术支持链接、商店描述，这些页面的地址一旦对外，就要保证长期有效；&lt;/li&gt;&#10;&lt;li&gt;&lt;strong&gt;收集反馈&lt;/strong&gt;：早期每一个用户的抱怨都值得记下来，但不必每一个都马上去改；&lt;/li&gt;&#10;&lt;li&gt;&lt;strong&gt;控制范围&lt;/strong&gt;：每次迭代只解决一个主要问题，留住节奏比一口气做完更重要。&lt;/li&gt;&#10;&lt;/ol&gt;&#10;&lt;h2 id="独立开发者要守住的三件事"&gt;&lt;a href="#%e7%8b%ac%e7%ab%8b%e5%bc%80%e5%8f%91%e8%80%85%e8%a6%81%e5%ae%88%e4%bd%8f%e7%9a%84%e4%b8%89%e4%bb%b6%e4%ba%8b" class="header-anchor"&gt;&lt;/a&gt;独立开发者要守住的三件事&#10;&lt;/h2&gt;&lt;ul&gt;&#10;&lt;li&gt;&lt;strong&gt;克制&lt;/strong&gt;：不做什么，和做什么同样重要；&lt;/li&gt;&#10;&lt;li&gt;&lt;strong&gt;记录&lt;/strong&gt;：把每次决策的理由写下来，半年后回看，才知道哪些判断是对的；&lt;/li&gt;&#10;&lt;li&gt;&lt;strong&gt;节奏&lt;/strong&gt;：独立开发是长跑，能稳定地投入小块时间，比偶尔熬夜冲刺更可持续。&lt;/li&gt;&#10;&lt;/ul&gt;&#10;&lt;h2 id="写在最后"&gt;&lt;a href="#%e5%86%99%e5%9c%a8%e6%9c%80%e5%90%8e" class="header-anchor"&gt;&lt;/a&gt;写在最后&#10;&lt;/h2&gt;&lt;p&gt;从一个想法到一个 App，中间隔着的不是灵感，而是一连串具体、细碎甚至有点枯燥的选择。但正是这些选择，让一个念头慢慢变成了可以被别人使用的作品。&lt;/p&gt;&#10;&lt;p&gt;这大概就是独立开发最让人上瘾的地方：&lt;strong&gt;你想到的，真的可以被做出来。&lt;/strong&gt;&lt;/p&gt;&#10;&lt;hr&gt;&#10;&lt;p&gt;&lt;em&gt;示例文章，仅用于展示博客的标题、引用、列表和段落排版。&lt;/em&gt;&lt;/p&gt;&#10;</description></item></channel></rss>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>创造 on LucaFoundry</title><link>https://lucafoundry.github.io/tags/%E5%88%9B%E9%80%A0/</link><description>Recent content in 创造 on LucaFoundry</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Sat, 26 Dec 2026 10:30:00 +0800</lastBuildDate><atom:link href="https://lucafoundry.github.io/tags/%E5%88%9B%E9%80%A0/index.xml" rel="self" type="application/rss+xml"/><item><title>从一个想法到一个 App：独立开发的思考</title><link>https://lucafoundry.github.io/posts/from-idea-to-app/</link><pubDate>Sat, 26 Dec 2026 10:30:00 +0800</pubDate><guid>https://lucafoundry.github.io/posts/from-idea-to-app/</guid><description>想法本身不值钱，值钱的是把问题想清楚、把最小版本做出来、再把它送到用户手里的过程。</description><content:encoded><![CDATA[<blockquote>
+<p>本文为示例文章，用来展示网站排版效果。</p>
+</blockquote>
+<h2 id="1想法不值钱问题才值钱">⁠1、⁠想法不值钱，问题才值钱</h2>
+<p>很多人都有过这样的时刻：突然想到一个点子，觉得要是做出来肯定有人用。可真正开始动手前，第一个该问的问题不是「这个想法酷不酷」，而是——<strong>它解决的是谁的问题，这个问题足够痛吗？</strong></p>
+<p>我自己在做「痛苦清单」这款 App 时，起点并不是一个功能列表，而是一个很具体的感受：人在焦虑或拖延时，脑子里装满了各种零零碎碎的担忧，越是想理清楚，越是乱成一团。于是问题变成了：能不能把这些模糊的痛感，变成一张可以写下、可以看清、可以逐条处理的清单？</p>
+<p>问题定义清楚了，功能做不做、怎么做，反而有了判断标准。</p>
+<h2 id="2先做能用的最小版本">⁠2、⁠先做能用的最小版本</h2>
+<p>独立开发者最大的敌人往往不是技术不够，而是<strong>一次想做太多</strong>。</p>
+<ul>
+<li>先列出「必须有」的两三件事，其余全部放进以后再说；</li>
+<li>选一条最短的路径把它做出来，能在自己手机上跑起来就算成功；</li>
+<li>用一周时间自己用，看看哪些设想其实多余，哪些没考虑到的麻烦反复出现。</li>
+</ul>
+<p>最小版本的价值不只是省时间，更是让你尽早<strong>用真实使用反馈修正想象</strong>。很多在纸上想得无比重要的功能，真正用起来才发现没人会点；而一些不起眼的小细节，反而决定了愿不愿意留下来。</p>
+<h2 id="3发布不是终点是迭代的起点">⁠3、⁠发布不是终点，是迭代的起点</h2>
+<p>把作品做出来只是一半，把它送到用户手里是另一半。对独立开发者来说，这一半通常更难：</p>
+<ol>
+<li><strong>上架与合规</strong>：隐私政策、技术支持链接、商店描述，这些页面的地址一旦对外，就要保证长期有效；</li>
+<li><strong>收集反馈</strong>：早期每一个用户的抱怨都值得记下来，但不必每一个都马上去改；</li>
+<li><strong>控制范围</strong>：每次迭代只解决一个主要问题，留住节奏比一口气做完更重要。</li>
+</ol>
+<h2 id="4独立开发者要守住的三件事">⁠4、⁠独立开发者要守住的三件事</h2>
+<ul>
+<li><strong>克制</strong>：不做什么，和做什么同样重要；</li>
+<li><strong>记录</strong>：把每次决策的理由写下来，半年后回看，才知道哪些判断是对的；</li>
+<li><strong>节奏</strong>：独立开发是长跑，能稳定地投入小块时间，比偶尔熬夜冲刺更可持续。</li>
+</ul>
+<h2 id="5写在最后">⁠5、⁠写在最后</h2>
+<p>从一个想法到一个 App，中间隔着的不是灵感，而是一连串具体、细碎甚至有点枯燥的选择。但正是这些选择，让一个念头慢慢变成了可以被别人使用的作品。</p>
+<p>这大概就是独立开发最让人上瘾的地方：<strong>你想到的，真的可以被做出来。</strong></p>
+<hr>
+<p><em>示例文章，仅用于展示博客的标题、引用、列表和段落排版。</em></p>
+]]></content:encoded></item></channel></rss>

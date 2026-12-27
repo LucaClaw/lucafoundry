@@ -1,1 +1,3 @@
 User-agent: *
+Disallow:
+Sitemap: https://lucafoundry.github.io/sitemap.xml
